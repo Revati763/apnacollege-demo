@@ -1,4 +1,2 @@
 # apnacollege-demo
-This is my first Git Repository.
-<br>
-Author -  revati khandekar
+Practice repository for learning Git fundamentals — version control, commits, and branching.
